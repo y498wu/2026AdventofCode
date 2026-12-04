@@ -1,13 +1,13 @@
 with open("input.txt", "r", encoding="utf-8") as file:
     chars = file.read().strip()
 
-# char_map = """
-# #.#.#
-# .....
-# #.#.#
-# .....
-# #.#.#
-# """.strip()
+char_map = """
+#.#.#
+.....
+#.#.#
+.....
+#.#.#
+""".strip()
 
 grid = [list(row) for row in chars.splitlines()]
 
